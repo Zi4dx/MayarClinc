@@ -1,127 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#082f28">
+<meta name="theme-color" content="#080808">
 <title>الهوية البصرية | مركز الميار للأسنان</title>
 <style>
-@font-face{font-family:Agnadeen;src:url(fonts/dg-agnadeen.ttf)}@font-face{font-family:Agnadeen;src:url(fonts/dg-agnadeen-bold.ttf);font-weight:700}@font-face{font-family:Agnadeen;src:url(fonts/dg-agnadeen-extra-bold.ttf);font-weight:800}
-:root{--green:#082f28;--green2:#0d493d;--gold:#d9bb88;--cream:#f4ead7;--ease:cubic-bezier(.2,.75,.25,1)}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:0;background:var(--green)}body{margin:0;font-family:Agnadeen,Tahoma,sans-serif;color:var(--cream);background:var(--green);-webkit-font-smoothing:antialiased}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}img{display:block;max-width:100%;user-select:none;-webkit-user-drag:none}
+@font-face{font-family:Agnadeen;src:url("fonts/dg-agnadeen.ttf")}@font-face{font-family:Agnadeen;src:url("fonts/dg-agnadeen-bold.ttf");font-weight:700}@font-face{font-family:Agnadeen;src:url("fonts/dg-agnadeen-extra-bold.ttf");font-weight:800}
+:root{--black:#080808;--white:#f7f7f5;--muted:#b8b8b5;--glass:rgba(255,255,255,.105);--stroke:rgba(255,255,255,.25);--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box}html{background:var(--black);scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:0}body{margin:0;background:var(--black);color:var(--white);font-family:Agnadeen,Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}img{display:block;max-width:100%;-webkit-user-drag:none}
 section{position:relative;min-height:100svh;overflow:hidden;isolation:isolate;scroll-snap-align:start}
-#intro{display:grid;place-items:center;text-align:center;padding:8vh 6vw;background:radial-gradient(ellipse at 50% 0%,#176457 0%,transparent 55%),linear-gradient(145deg,#062820,#0c493c 65%,#061e1a)}
-.intro-inner{width:min(900px,100%);display:grid;justify-items:center;gap:clamp(18px,3vh,34px)}
-.brandmark{width:min(64vw,410px);height:auto;filter:drop-shadow(0 18px 35px #0005)}
-.kicker{color:var(--gold);font-size:clamp(14px,1.5vw,18px);letter-spacing:.22em}
-h1{font-size:clamp(42px,8vw,88px);line-height:1.1;margin:0;font-weight:800;color:#f6e8ce}
-.intro-copy{font-size:clamp(17px,2vw,23px);line-height:1.8;opacity:.83;margin:0}
-.line{width:90px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.pills{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px}
-.pills button,.action{border:1px solid #d9bb8870;background:#ffffff0b;color:var(--cream);padding:11px 22px;border-radius:99px;transition:.35s var(--ease)}
-.pills button:hover,.action:hover{background:#d9bb8825;transform:translateY(-3px)}
-.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:grid;justify-items:center;gap:8px;color:var(--gold);font-size:14px;opacity:.85}
-.scroll-cue i{width:22px;height:22px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(45deg);animation:down 1.7s infinite}
-@keyframes down{0%,100%{translate:0 -4px;opacity:.35}50%{translate:0 5px;opacity:1}}
-/* brochure presentation */
-#brochure{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:clamp(20px,3vh,34px);padding:clamp(70px,9vh,100px) 5vw;background:radial-gradient(ellipse at 50% 0%,#f5e8cf,#d6bd91 70%,#c5a879);color:var(--green)}
-.section-head{text-align:center;position:relative;z-index:2}.section-head small{color:#9c7746;font-size:17px;letter-spacing:.14em}.section-head h2{font-size:clamp(34px,5vw,58px);margin:4px 0 2px;line-height:1.2;font-weight:800}.section-head p{margin:0;color:#345348;font-size:clamp(15px,1.6vw,19px)}
-.brochure-stage{width:min(86vw,1120px);perspective:1800px;position:relative;margin:0 auto;filter:drop-shadow(0 30px 28px #3b2a1740)}
-.brochure{width:100%;aspect-ratio:3488/2429;position:relative;transform-style:preserve-3d;transition:transform 1.15s var(--ease);cursor:pointer}
+#intro,#outro{display:grid;place-items:center;text-align:center;background:#080808;padding:9vh 6vw}
+.intro-content,.outro-content{width:min(900px,100%);display:grid;justify-items:center;gap:clamp(20px,3.5vh,36px)}
+.clinic-logo{width:min(48vw,260px);max-height:220px;object-fit:contain;filter:grayscale(1) brightness(0) invert(1);opacity:.94}
+.eyebrow{font-size:12px;letter-spacing:.28em;color:#aaa;text-transform:uppercase}
+h1{font-size:clamp(44px,8.2vw,96px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.035em}
+.intro-sub{font-size:clamp(16px,2vw,21px);line-height:1.9;color:#c7c7c4;margin:0;max-width:560px}
+.rule{height:1px;width:68px;background:#777}
+.scroll-link{position:absolute;bottom:28px;left:50%;translate:-50% 0;display:flex;align-items:center;gap:12px;color:#aaa;font-size:13px;letter-spacing:.08em}
+.scroll-link:after{content:"";width:24px;height:24px;border-left:1px solid #aaa;border-bottom:1px solid #aaa;rotate:-45deg;animation:arrow 1.8s ease-in-out infinite}
+@keyframes arrow{0%,100%{transform:translateY(-3px);opacity:.4}50%{transform:translateY(5px);opacity:1}}
+/* Full-bleed photography: color is intentionally kept inside the photographs. */
+.photo-section{display:flex;align-items:flex-end;justify-content:flex-start;background:#111}
+.photo-section>.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;transform:scale(1.045);transition:transform 1.8s var(--ease);will-change:transform}
+.photo-section.in-view>.photo{transform:scale(1)}
+.photo-section:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.84) 0%,rgba(0,0,0,.45) 24%,rgba(0,0,0,0) 58%)}
+.photo-caption{position:relative;z-index:1;margin:0 clamp(22px,7vw,104px) clamp(42px,8vh,88px) 22px;max-width:min(560px,calc(100% - 44px));text-align:right}
+.photo-caption .num{display:inline-block;font-size:12px;letter-spacing:.22em;color:#d0d0cc;margin-bottom:12px}
+.photo-caption h2{font-size:clamp(34px,5.4vw,66px);line-height:1.12;margin:0 0 9px;font-weight:800}
+.photo-caption p{font-size:clamp(15px,1.7vw,19px);line-height:1.75;color:#e2e2df;margin:0;max-width:480px}
+.glass-nav{position:absolute;top:24px;right:clamp(18px,4vw,56px);z-index:3;display:flex;gap:6px;padding:6px;border:1px solid var(--stroke);border-radius:99px;background:rgba(20,20,20,.24);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.glass-nav a{font-size:13px;color:#fff;padding:8px 14px;border-radius:99px;transition:background .3s}
+.glass-nav a:hover{background:rgba(255,255,255,.16)}
+/* Brochure flip display */
+#brochure{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,3.5vh,36px);padding:90px 5vw 72px;background:#101010}
+.section-title{text-align:center;position:relative;z-index:2}
+.section-title .eyebrow{color:#aaa}
+.section-title h2{font-size:clamp(34px,5.5vw,64px);margin:8px 0 5px;line-height:1.15}
+.section-title p{font-size:clamp(15px,1.6vw,18px);color:#aaa;margin:0}
+.brochure-wrap{width:min(88vw,1120px);perspective:1700px;filter:drop-shadow(0 28px 35px rgba(0,0,0,.45))}
+.brochure{position:relative;width:100%;aspect-ratio:2400/1671;transform-style:preserve-3d;transition:transform 1.15s var(--ease);cursor:pointer;outline:none}
 .brochure.flipped{transform:rotateY(180deg)}
-.brochure-face{position:absolute;inset:0;overflow:hidden;border-radius:3px;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#eee;box-shadow:inset 0 0 0 1px #0002}
-.brochure-face img{width:100%;height:100%;object-fit:cover}
-.brochure-face.back{transform:rotateY(180deg)}
-.brochure-face:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,#fff2,transparent 23%,transparent 78%,#0001)}
-.brochure-controls{display:flex;align-items:center;gap:12px;justify-content:center}
-.brochure-controls button{border:1px solid #174a3b55;border-radius:30px;padding:10px 22px;background:#fff5;color:#123d31;font-weight:700;transition:.3s}
-.brochure-controls button.active,.brochure-controls button:hover{background:var(--green);color:var(--cream)}
-/* full-bleed 1:1 portfolio images */
-.showcase{display:grid;place-items:center;background:#0b3029}
-.showcase-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2;transform:scale(1.035);transition:transform 1.8s var(--ease),filter 1.2s}
-.showcase.visible .showcase-photo{transform:scale(1)}
-.showcase:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#061f1bd9 0%,#061f1b75 42%,#061f1b10 100%),linear-gradient(0deg,#061f1b70,transparent 42%)}
-.info-card{position:absolute;right:clamp(22px,7vw,110px);bottom:clamp(36px,9vh,100px);width:min(410px,calc(100% - 44px));padding:clamp(20px,3vw,32px);border:1px solid #e6d2aa55;border-radius:22px;background:#082f28d9;backdrop-filter:blur(16px);box-shadow:0 24px 65px #0003}
-.info-card small{color:var(--gold);font-size:17px}.info-card h2{font-size:clamp(30px,4vw,48px);margin:5px 0 8px;line-height:1.15}.info-card p{font-size:17px;line-height:1.75;margin:0 0 18px;color:#f4ead7d9}
-.action{display:inline-flex;align-items:center;gap:8px;padding:9px 18px}
-.next{position:absolute;bottom:28px;left:32px;color:#fff;opacity:.8;font-size:15px}
-#outro{display:grid;place-items:center;text-align:center;padding:8vh 6vw;background:radial-gradient(ellipse at 50% 15%,#176052,transparent 58%),linear-gradient(150deg,#082f28,#061e1a)}
-.outro-inner{display:grid;justify-items:center;gap:clamp(20px,4vh,42px);width:min(850px,100%)}
-.agency-logo{width:min(82vw,700px);height:auto;filter:drop-shadow(0 18px 45px #0005)}
-#outro h2{font-size:clamp(32px,5.5vw,62px);font-weight:800;margin:0;color:#f4ead7}
-#outro p{margin:0;color:var(--gold);font-size:clamp(16px,2vw,21px)}
-/* clean reveal animation */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.visible .reveal{opacity:1;transform:none}
-.reveal.delay{transition-delay:.16s}
+.face{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3px;background:#eee}
+.face img{width:100%;height:100%;object-fit:cover}
+.face.back{transform:rotateY(180deg)}
+.brochure:focus-visible{outline:2px solid white;outline-offset:8px}
+.flip-tools{display:flex;gap:9px;padding:5px;border:1px solid var(--stroke);border-radius:99px;background:var(--glass);backdrop-filter:blur(18px)}
+.flip-tools button{border:0;background:transparent;padding:9px 20px;border-radius:99px;color:#c9c9c9;font-size:14px;transition:.3s}
+.flip-tools button.active,.flip-tools button:hover{background:rgba(255,255,255,.18);color:white}
+#invitation .photo{object-position:center 53%}
+#notebook .photo{object-position:center}
+#bag .photo{object-position:center}
+.outro-logo{width:min(76vw,700px);height:auto;filter:brightness(0) invert(1);opacity:.96}
+#outro h2{font-size:clamp(38px,6vw,72px);margin:0;line-height:1.1}
+#outro p{font-size:clamp(15px,1.8vw,19px);color:#aaa;margin:0}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.in-view .reveal{opacity:1;transform:translateY(0)}
+.reveal.d2{transition-delay:.14s}.reveal.d3{transition-delay:.28s}
 @media(max-width:700px){
- .showcase-photo{object-fit:cover;object-position:center}
- .showcase:after{background:linear-gradient(0deg,#061f1beF 0%,#061f1b8c 40%,#061f1b08 78%)}
- .info-card{right:18px;bottom:8vh;width:calc(100% - 36px);padding:20px;border-radius:18px}
- .next{left:18px;bottom:20px}
- .brochure-stage{width:94vw}
- #brochure{gap:24px;padding-inline:3vw}
- .pills button{padding:10px 16px}
+ html{scroll-snap-type:y proximity}
+ #intro,#outro{padding-inline:22px}
+ .clinic-logo{width:min(62vw,220px)}
+ .photo-section>.photo{object-fit:cover}
+ .photo-section:after{background:linear-gradient(to top,rgba(0,0,0,.88) 0%,rgba(0,0,0,.48) 30%,transparent 68%)}
+ .photo-caption{margin:0 22px 8vh 22px;max-width:calc(100% - 44px)}
+ .glass-nav{top:15px;right:15px}
+ .glass-nav a{font-size:12px;padding:7px 11px}
+ .brochure-wrap{width:96vw}
+ #brochure{padding:84px 2vw 66px;gap:25px}
+ .face{border-radius:2px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <section id="intro">
- <div class="intro-inner">
-  <img class="brandmark reveal" src="logo.png" alt="شعار مركز الميار للأسنان">
-  <span class="kicker reveal delay">AL MAYAR DENTAL CENTER</span>
-  <div class="line reveal delay"></div>
-  <h1 class="reveal delay">الهوية البصرية</h1>
-  <p class="intro-copy reveal delay">هوية تعكس الثقة والعناية،<br>وتمنح كل تفصيلة حضورها الخاص.</p>
-  <div class="pills reveal delay">
-   <button data-target="brochure">المطوية التعريفية</button>
-   <button data-target="notebook">الدفتر والقلم</button>
-   <button data-target="bag">الكيس الورقي</button>
-  </div>
+ <div class="intro-content">
+  <img class="clinic-logo reveal" src="logo.png" alt="شعار مركز الميار للأسنان">
+  <span class="eyebrow reveal d2">AL MAYAR DENTAL CENTER</span>
+  <div class="rule reveal d2"></div>
+  <h1 class="reveal d2">الهوية البصرية</h1>
+  <p class="intro-sub reveal d3">هوية متكاملة لمركز الميار للأسنان،<br>حضور بصري هادئ يعكس الثقة والاهتمام بالتفاصيل.</p>
  </div>
- <a class="scroll-cue" href="#brochure"><span>اكتشف الهوية</span><i></i></a>
+ <a class="scroll-link" href="#brochure">اكتشف الهوية</a>
 </section>
+
 <section id="brochure">
- <header class="section-head reveal"><small>01 — PRINT DESIGN</small><h2>المطوية التعريفية</h2><p>تصميم بوجهين، بتفاصيل متكاملة من الأمام والخلف</p></header>
- <div class="brochure-stage reveal delay">
+ <header class="section-title reveal"><span class="eyebrow">01 / PRINT DESIGN</span><h2>المطوية التعريفية</h2><p>وجهان، وتفاصيل تحكي قصة واحدة.</p></header>
+ <div class="brochure-wrap reveal d2">
   <div class="brochure" id="brochureCard" role="button" tabindex="0" aria-label="اقلب المطوية">
-   <div class="brochure-face front"><img src="img/brochure-cover.webp" alt="الوجه الأول للمطوية"></div>
-   <div class="brochure-face back"><img src="img/brochure-info.webp" alt="الوجه الثاني للمطوية"></div>
+   <div class="face front"><img src="img/brochure-cover.webp" alt="الوجه الأول للمطوية"></div>
+   <div class="face back"><img src="img/brochure-info.webp" alt="الوجه الثاني للمطوية"></div>
   </div>
  </div>
- <div class="brochure-controls reveal delay">
-  <button id="frontBtn" class="active">الوجه الأول</button><button id="backBtn">الوجه الثاني</button>
- </div>
- <a class="scroll-cue" href="#notebook"><span>التالي</span><i></i></a>
+ <div class="flip-tools reveal d3"><button id="frontBtn" class="active">الوجه الأول</button><button id="backBtn">الوجه الثاني</button></div>
+ <a class="scroll-link" href="#invitation">التالي</a>
 </section>
-<section class="showcase" id="notebook">
- <img class="showcase-photo" src="img/notebook.webp" alt="موك أب الدفتر والقلم بهوية مركز الميار">
- <div class="info-card reveal"><small>02 — BRAND APPLICATION</small><h2>الدفتر والقلم</h2><p>تطبيق الهوية على دفتر أنيق وقلم يحملان شعار المركز، ضمن مجموعة مكتبية متناسقة.</p><a class="action" href="#bag">المشروع التالي ←</a></div>
- <span class="next">02 / 03</span>
+
+<section class="photo-section" id="invitation">
+ <img class="photo" src="img/vip-invitation.webp" alt="موك أب دعوة VIP لمركز الميار للأسنان">
+ <nav class="glass-nav"><a href="#brochure">المطوية</a><a href="#notebook">الدفتر</a><a href="#bag">الكيس</a></nav>
+ <div class="photo-caption reveal"><span class="num">02 / VIP INVITATION</span><h2>دعوة كبار الشخصيات</h2><p>تصميم دعوة خاصة بتفاصيل أنيقة، وتقديم بصري يليق بالمناسبة.</p></div>
 </section>
-<section class="showcase" id="bag">
- <img class="showcase-photo" src="img/bag.webp" alt="موك أب الكيس الورقي بهوية مركز الميار">
- <div class="info-card reveal"><small>03 — BRAND APPLICATION</small><h2>الكيس الورقي</h2><p>تطبيق الهوية على الكيس الورقي، بتفاصيل تحافظ على حضور العلامة واتساقها.</p><a class="action" href="#outro">الختام ←</a></div>
- <span class="next">03 / 03</span>
+
+<section class="photo-section" id="notebook">
+ <img class="photo" src="img/notebook.webp" alt="تطبيق الهوية على الدفتر والقلم">
+ <div class="photo-caption reveal"><span class="num">03 / BRAND APPLICATION</span><h2>الدفتر والقلم</h2><p>تطبيق الهوية على القطع المكتبية، مع الحفاظ على بساطة العلامة واتساقها.</p></div>
 </section>
+
+<section class="photo-section" id="bag">
+ <img class="photo" src="img/bag.webp" alt="تطبيق الهوية على الكيس الورقي">
+ <div class="photo-caption reveal"><span class="num">04 / BRAND APPLICATION</span><h2>الكيس الورقي</h2><p>حضور العلامة يمتد إلى كل تفصيلة، من التصميم إلى تجربة الاستلام.</p></div>
+</section>
+
 <section id="outro">
- <div class="outro-inner">
-  <div class="line reveal"></div>
-  <h2 class="reveal delay">شكراً على المشاهدة</h2>
-  <p class="reveal delay">تصميم وتنفيذ الهوية البصرية</p>
-  <img class="agency-logo reveal delay" src="img/focus-advertising.webp" alt="Focus Advertising — شركة فوكس للخدمات الإعلانية">
+ <div class="outro-content">
+  <div class="rule reveal"></div>
+  <h2 class="reveal d2">شكراً على المشاهدة</h2>
+  <p class="reveal d2">تصميم وتنفيذ الهوية البصرية</p>
+  <img class="outro-logo reveal d3" src="img/focus-advertising-white.png" alt="شركة فوكس للخدمات الإعلانية — Focus Advertising">
  </div>
 </section>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-$$('[data-target]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.target).scrollIntoView({behavior:'smooth'})));
 const card=$('#brochureCard'),front=$('#frontBtn'),back=$('#backBtn');
-function setSide(isBack){card.classList.toggle('flipped',isBack);front.classList.toggle('active',!isBack);back.classList.toggle('active',isBack)}
-front.onclick=()=>setSide(false);back.onclick=()=>setSide(true);
-card.addEventListener('click',()=>setSide(!card.classList.contains('flipped')));
+function flip(toBack){card.classList.toggle('flipped',toBack);front.classList.toggle('active',!toBack);back.classList.toggle('active',toBack)}
+front.addEventListener('click',()=>flip(false));back.addEventListener('click',()=>flip(true));
+card.addEventListener('click',()=>flip(!card.classList.contains('flipped')));
 card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}});
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('visible')}),{threshold:.18});
-$$('section').forEach(s=>observer.observe(s));
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in-view')}),{threshold:.16});
+$$('section').forEach(s=>io.observe(s));
 </script>
 </body></html>
